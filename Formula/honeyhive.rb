@@ -9,20 +9,20 @@ class Honeyhive < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.10.0/honeyhive-1.10.0-macos-arm64.tar.gz"
-      sha256 "142748de4b2fd52442517cdd7a016262205ebbd4f1da7ae0b3f50c2873927a57"
+      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.11.0/honeyhive-1.11.0-macos-arm64.tar.gz"
+      sha256 "6eb723134a45b528f08c1c147d3f29e2be683f3a8685c183f5c1c52aa3e3a86e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.10.0/honeyhive-1.10.0-linux-arm64.tar.gz"
-      sha256 "9c8dc6ba4745b5e19e6c703e88e279304342b377c03af4f521631448b0a688ae"
+      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.11.0/honeyhive-1.11.0-linux-arm64.tar.gz"
+      sha256 "1579db7bc8065c570a2bfc7763ae9ebc14dd200eab9031dacd7682dcfc2e2b99"
     end
 
     on_intel do
-      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.10.0/honeyhive-1.10.0-linux-x64.tar.gz"
-      sha256 "6571da17653873b73009e50f9b63beeb957d94f0e277984399f8be0cd19c8249"
+      url "https://github.com/honeyhiveai/honeyhive-cli/releases/download/v1.11.0/honeyhive-1.11.0-linux-x64.tar.gz"
+      sha256 "3dfcc61261167e3d366722103cc723866f2bc06e175783739aef716b60896a67"
     end
   end
 
